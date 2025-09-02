@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "701520177767",
+    "project_id": "cotton-kids-wear-house",
+    "storage_bucket": "cotton-kids-wear-house.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701520177767:android:503289a4ab53d703cfc2c2",
+        "android_client_info": {
+          "package_name": "com.example.cotton_kids_wear_house"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVZOjNgR2cpLzYB8nFiHI6R_Wy5HyX4P8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
